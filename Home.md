@@ -11,7 +11,7 @@ Each of the provided endpoints is searchable via [Ransack](https://github.com/ac
 I want to query the Cards endpoint and find all of the cards with a name like "Y'shtola". I add the query parameter `name_cont=y'shtola` which will tell the API to look for all cards with a **name** **cont**aining "Y'shtola". This will make my API call look like the following:
 
 ```
-https://triad.raelys.com/cards?name_cont=y'shtola
+https://triad.raelys.com/api/cards?name_cont=y'shtola
 ```
 
 #### Predicates
