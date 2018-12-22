@@ -2,11 +2,11 @@
 
 This is a RESTful JSON API designed to provide you with all of the application's available data in an API format. Use the navigation on the right to get more details on the individual endpoints.
 
-### Search
+## Search
 
 Each of the provided endpoints is searchable via [Ransack](https://github.com/activerecord-hackery/ransack/wiki/Basic-Searching#eq-equals)-like query parameters. In order to search on a particular field, you must add a query parameter to a search endpoint that matches the following format `ATTRIBUTE_PREDICATE=CRITERIA`. We'll take a look at predicates in a bit, but let's have a simple example first.
 
-#### Example
+### Example
 
 I want to query the Cards endpoint and find all of the cards with a name like "Y'shtola". I add the query parameter `name_cont=y'shtola` which will tell the API to look for all cards with a **name** **cont**aining "Y'shtola". This will make my API call look like the following:
 
@@ -27,7 +27,7 @@ The table below lists the predicates supported by the API.
 | **start, end** | Starts/Ends with |
 | **in** | In list/range of values |
 
-#### Complex examples
+### Complex examples
 
 Now that you've seen all of the predicates, let's take a look at them in action.
 
@@ -45,7 +45,7 @@ You can provide any number of query parameters and they will be AND'd together (
 https://triad.raelys.com/api/npcs?location_eq=Kugane&patch_gt=4.0
 ```
 
-#### Final Notes
+### Final Notes
 
 If any of your query conditions are invalid, the API will ignore it. If you find yourself pulling back the full list of results, something is probably wrong!
 
