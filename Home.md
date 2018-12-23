@@ -52,3 +52,13 @@ If any of your query conditions are invalid, the API will ignore it. If you find
 Some of the more complex attributes (like those in nested objects) are not 1:1 with what you will see in the API results, and they will also be ignored. Please consult the schema information annotated within the relevant [model](https://github.com/mattantonelli/ffxiv-triple-triad/tree/master/app/models) to validate that you are using the correct columns.
 
 If you have any issues, feel free to give me a shout on my Discord server. A link is available on the homepage of the website.
+
+---
+
+## Search Limit
+
+To limit the number of results from your search, use the `limit` query parameter. For example, if I only wanted the first Y'shtola card:
+
+```
+https://triad.raelys.com/api/cards?name_cont=y'shtola&limit=1
+```
