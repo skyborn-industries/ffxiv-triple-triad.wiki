@@ -1,12 +1,12 @@
 ## Get Pack
 ```
-GET https://triad.raelys.com/packs/:id
+GET https://triad.raelys.com/api/packs/:id
 ```
 
 #### Example
 
 ```
-GET https://triad.raelys.com/packs/1
+GET https://triad.raelys.com/api/packs/1
 ```
 
 ```json
@@ -22,12 +22,12 @@ GET https://triad.raelys.com/packs/1
 
 ### Pack List
 ```
-GET https://triad.raelys.com/packs
+GET https://triad.raelys.com/api/packs
 ```
 
 ### Pack Search
 ```
-GET https://triad.raelys.com/packs?name_start=imperial
+GET https://triad.raelys.com/api/packs?name_en_start=imperial
 ```
 
 #### Example
@@ -35,7 +35,7 @@ GET https://triad.raelys.com/packs?name_start=imperial
 ```json
 {
     "query": {
-        "name_start": "imperial"
+        "name_en_start": "imperial"
     },
     "count": 1,
     "results": [
