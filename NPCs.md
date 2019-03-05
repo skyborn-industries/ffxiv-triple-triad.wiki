@@ -1,12 +1,12 @@
 ## Get NPC
 ```
-GET https://triad.raelys.com/npcs/:id
+GET https://triad.raelys.com/api/npcs/:id
 ```
 
 #### Example
 
 ```
-GET https://triad.raelys.com/npcs/2293762
+GET https://triad.raelys.com/api/npcs/2293762
 ```
 
 ```json
@@ -17,6 +17,7 @@ GET https://triad.raelys.com/npcs/2293762
     "patch": "2.51",
     "location": {
         "name": "Upper La Noscea",
+        "region": "La Noscea",
         "x": 14,
         "y": 24
     },
@@ -32,12 +33,12 @@ GET https://triad.raelys.com/npcs/2293762
 
 ### NPC List
 ```
-GET https://triad.raelys.com/npcs
+GET https://triad.raelys.com/api/npcs
 ```
 
 ### NPC Search
 ```
-GET https://triad.raelys.com/npcs?location_end=La%20Noscea
+GET https://triad.raelys.com/api/npcs?location_name_en_end=La%20Noscea
 ```
 
 #### Example
@@ -45,7 +46,7 @@ GET https://triad.raelys.com/npcs?location_end=La%20Noscea
 ```json
 {
     "query": {
-        "location_end": "La Noscea"
+        "location_name_en_end": "La Noscea"
     },
     "count": 4,
     "results": [
@@ -60,5 +61,5 @@ GET https://triad.raelys.com/npcs?location_end=La%20Noscea
 Data is also available for an NPC's deck, but it is hidden by default. In order to retrieve this information, please include the query parameter `deck=1` with any of the calls above. For example:
 
 ```
-GET https://triad.raelys.com/npcs/2293762?deck=1
+GET https://triad.raelys.com/api/npcs/2293762?deck=1
 ```
