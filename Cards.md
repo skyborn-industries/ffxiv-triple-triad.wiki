@@ -58,7 +58,7 @@ GET https://triad.raelys.com/cards
 
 ## Card Search
 ```
-GET https://triad.raelys.com/cards?name_cont=y'shtola
+GET https://triad.raelys.com/cards?name_en_cont=y'shtola
 ```
 
 #### Example
@@ -66,7 +66,7 @@ GET https://triad.raelys.com/cards?name_cont=y'shtola
 ```json
 {
     "query": {
-        "name_cont": "y'shtola"
+        "name_en_cont": "y'shtola"
     },
     "count": 2,
     "results": [
