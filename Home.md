@@ -4,14 +4,14 @@ This is a RESTful JSON API designed to provide you with all of the application's
 
 ## Search
 
-Each of the provided endpoints is searchable via [Ransack](https://github.com/activerecord-hackery/ransack/wiki/Basic-Searching#eq-equals)-like query parameters. In order to search on a particular field, you must add a query parameter to a search endpoint that matches the following format `ATTRIBUTE_PREDICATE=CRITERIA`. We'll take a look at predicates in a bit, but let's have a simple example first.
+Each of the provided endpoints is searchable via [Ransack](https://github.com/activerecord-hackery/ransack/wiki/Basic-Searching#eq-equals)-like query parameters. In order to search on a particular field, you must add a query parameter to a search endpoint that matches the following format `ATTRIBUTE_LOCALE_PREDICATE=CRITERIA`. We'll take a look at predicates in a bit, but let's have a simple example first.
 
 ### Example
 
-I want to query the Cards endpoint and find all of the cards with a name like "Y'shtola". I add the query parameter `name_cont=y'shtola` which will tell the API to look for all cards with a **name** **cont**aining "Y'shtola". This will make my API call look like the following:
+I want to query the Cards endpoint and find all of the cards with a name like "Y'shtola". I add the query parameter `name_en_cont=y'shtola` which will tell the API to look for all cards with a **name** **cont**aining "Y'shtola". This will make my API call look like the following:
 
 ```
-https://triad.raelys.com/api/cards?name_cont=y'shtola
+https://triad.raelys.com/api/cards?name_en_cont=y'shtola
 ```
 
 #### Predicates
@@ -42,7 +42,7 @@ https://triad.raelys.com/api/cards?id_in=1...6
 You can provide any number of query parameters and they will be AND'd together (no OR, sorry!) The following will let me find all NPCs in Kugane who were added after patch 4.0.
 
 ```
-https://triad.raelys.com/api/npcs?location_eq=Kugane&patch_gt=4.0
+https://triad.raelys.com/api/npcs?location_name_en_eq=Kugane&patch_gt=4.0
 ```
 
 ### Final Notes
@@ -60,5 +60,5 @@ If you have any issues, feel free to give me a shout on my Discord server. A lin
 To limit the number of results from your search, use the `limit` query parameter. For example, if I only wanted the first Y'shtola card:
 
 ```
-https://triad.raelys.com/api/cards?name_cont=y'shtola&limit=1
+https://triad.raelys.com/api/cards?name_en_cont=y'shtola&limit=1
 ```
