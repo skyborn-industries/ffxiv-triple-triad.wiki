@@ -1,12 +1,12 @@
 ## Get Card
 ```
-GET https://triad.raelys.com/cards/:id
+GET https://triad.raelys.com/api/cards/:id
 ```
 
 #### Example
 
 ```
-GET https://triad.raelys.com/cards/240
+GET https://triad.raelys.com/api/cards/240
 ```
 
 ```json
@@ -53,12 +53,12 @@ GET https://triad.raelys.com/cards/240
 
 ## Card List
 ```
-GET https://triad.raelys.com/cards
+GET https://triad.raelys.com/api/cards
 ```
 
 ## Card Search
 ```
-GET https://triad.raelys.com/cards?name_en_cont=y'shtola
+GET https://triad.raelys.com/api/cards?name_en_cont=y'shtola
 ```
 
 #### Example
