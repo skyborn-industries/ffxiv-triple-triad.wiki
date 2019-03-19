@@ -2,6 +2,21 @@
 
 This is a RESTful JSON API designed to provide you with all of the application's available data in an API format. Use the navigation on the right to get more details on the individual endpoints.
 
+## Language
+
+The API data is available in English, French, German, and Japanese. To request the data in a specific language, just provide the language parameter with the desired locale. Please be aware that not all card "source" data is localized.
+
+```
+https://triad.raelys.com/api/cards/240?language=fr
+```
+
+| Language | Locale |
+| - | - |
+| English | en |
+| French | fr |
+| German | de |
+| Japanese | ja |
+
 ## Search
 
 Each of the provided endpoints is searchable via [Ransack](https://github.com/activerecord-hackery/ransack/wiki/Basic-Searching#eq-equals)-like query parameters. In order to search on a particular field, you must add a query parameter to a search endpoint that matches the following format `ATTRIBUTE_LOCALE_PREDICATE=CRITERIA`. We'll take a look at predicates in a bit, but let's have a simple example first.
