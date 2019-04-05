@@ -12,7 +12,7 @@ GET https://triad.raelys.com/api/cards/240
 ```json
 {
     "id": 240,
-    "sort_id": 227,
+    "sort_id": 238,
     "name": "Omega",
     "description": "A self-evolving weapon originating from a distant star, Omega is able to upgrade its own functions and expand its armaments by analyzing data accumulated through combat with other powerful entities. It was research into this machine in its dormant state which allowed the ancient Allagans to achieve incredible advances in aetherochemical technologies.",
     "stars": 5,
@@ -20,15 +20,6 @@ GET https://triad.raelys.com/api/cards/240
     "sell_price": 1500,
     "icon": "https://triad.raelys.com/images/cards/small/240.png",
     "image": "https://triad.raelys.com/images/cards/large/240.png",
-    "sources": {
-        "npcs": [],
-        "pack": null,
-        "drops": [
-            "Alphascape V3.0",
-            "Alphascape V4.0"
-        ],
-        "purchase": 0
-    },
     "stats": {
         "numeric": {
             "top": 6,
@@ -47,6 +38,16 @@ GET https://triad.raelys.com/api/cards/240
         "id": 0,
         "name": "Normal",
         "image": null
+    },
+    "owned": "44%",
+    "sources": {
+        "npcs": [],
+        "pack": null,
+        "drops": [
+            "Alphascape V3.0",
+            "Alphascape V4.0"
+        ],
+        "purchase": null
     }
 }
 ```
