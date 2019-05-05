@@ -44,8 +44,8 @@ GET https://triad.raelys.com/api/cards/240
         "npcs": [],
         "pack": null,
         "drops": [
-            "Alphascape V3.0",
-            "Alphascape V4.0"
+            "Raid: Alphascape V3.0",
+            "Raid: Alphascape V4.0"
         ],
         "purchase": null
     }
