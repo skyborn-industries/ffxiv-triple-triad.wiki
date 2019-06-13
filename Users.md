@@ -19,10 +19,8 @@ GET https://triad.raelys.com/api/users/123217741707476995
         "missing": 4,
         "total": 252,
         "completion": "98%",
-        "ids": [243, 245, 249, 252],
-        "random_missing": [
-          ...
-        ]
+        "ids": [ ... ],
+        "random_missing": [ ... ]
     },
     "npcs": {
         "defeated": 85,
